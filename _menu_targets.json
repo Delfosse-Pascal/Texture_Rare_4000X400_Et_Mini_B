@@ -1,0 +1,18 @@
+{
+  "_comment": "Mapping cibles du menu principal (§4 bis). Source de verite des href du menu. Fichier de memorisation cross-build, EXCLU du livrable (prefixe _). Verifie le 2026-06-01.",
+  "base": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/",
+  "verified_on": "2026-06-01",
+  "targets": [
+    { "label": "Accueil",          "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                          "http": 200, "source": "racine" },
+    { "label": "Menu Rapide",      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                          "http": 200, "source": "fallback racine documente (aucun equivalent reel)" },
+    { "label": "Aleatoire",        "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html",            "http": 200, "source": "index_links.js (sitealeatoire)" },
+    { "label": "Mes Bannieres",    "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html", "http": 200, "source": "index_links.js (Les_Bannieres_De_Pascal)" },
+    { "label": "Musique Pascal",   "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/La_Musique_Libre/index.html",         "http": 200, "source": "index_links.js (La Musique Libre)" },
+    { "label": "Menu Sociaux",     "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html",              "http": 200, "source": "index_links.js (menusociaux)" },
+    { "label": "Mon Arts",         "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Toiles_De_Pascal/index.html",     "http": 200, "source": "index_links.js (Les Toiles De Pascal)" },
+    { "label": "Video en ligne",   "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html",           "http": 200, "source": "index_links.js (Video En Ligne)" },
+    { "label": "Clips Video",      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html",              "http": 200, "source": "index_links.js (clipenligne)" },
+    { "label": "Folie De Pascal",  "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Index_De_Folie_De_Pascal/index.html", "http": 200, "source": "index_links.js (Index De Folie De Pascal)" },
+    { "label": "Illution Optique", "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/300_illusions_Optiques/index.html",   "http": 200, "source": "index_links.js (300 illusions Optiques)" }
+  ]
+}

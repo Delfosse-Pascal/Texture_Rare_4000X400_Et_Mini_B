@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musique</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css" onerror="this.remove()">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer onerror="this.remove()"></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css" onerror="this.remove()">
+<style>
+
+:root{
+ --bg1:#0b0510;--panel:rgba(30,16,52,.74);--fg:#f3e9ff;--muted:#bda9d6;
+ --line:rgba(200,170,255,.28);--silver:#cfd3dc;--violet:#9b30ff;--rose:#ff5fd2;--blue:#2a8cff;
+ --ui-font:'Special Elite',Georgia,serif;
+}
+[data-theme="light"]{
+ --bg1:#ece7f7;--panel:rgba(255,255,255,.82);--fg:#241433;--muted:#5a4a72;
+ --line:rgba(120,70,180,.32);--silver:#6f7480;--violet:#7a1fd0;--rose:#d63aa8;--blue:#1769d6;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--ui-font);color:var(--fg);background:var(--bg1);min-height:100vh;line-height:1.5}
+img{max-width:100%}
+a{color:var(--blue)}
+/* fonds (motifs disco, 100% CSS, hors-ligne) */
+body[data-bg="0"]{background:
+ radial-gradient(circle at 20% 15%,rgba(155,48,255,.20),transparent 42%),
+ radial-gradient(circle at 82% 80%,rgba(42,140,255,.20),transparent 42%),
+ radial-gradient(circle at 50% 50%,rgba(255,95,210,.10),transparent 60%),var(--bg1)}
+body[data-bg="1"]{background:
+ repeating-linear-gradient(60deg,rgba(255,255,255,.04) 0 2px,transparent 2px 24px),
+ radial-gradient(circle at 70% 18%,rgba(255,95,210,.18),transparent 46%),var(--bg1)}
+body[data-bg="2"]{background:
+ radial-gradient(rgba(207,211,220,.10) 1.4px,transparent 1.5px) 0 0/26px 26px,
+ radial-gradient(circle at 30% 80%,rgba(155,48,255,.18),transparent 50%),var(--bg1)}
+body[data-bg="3"]{background:
+ conic-gradient(from 180deg at 50% -10%,rgba(42,140,255,.16),transparent 30%,rgba(255,95,210,.16) 60%,transparent),
+ var(--bg1)}
+body[data-bg="4"]{background:
+ repeating-linear-gradient(120deg,rgba(155,48,255,.07) 0 12px,transparent 12px 30px),
+ radial-gradient(circle at 15% 85%,rgba(42,140,255,.18),transparent 45%),var(--bg1)}
+/* TRIPLE VERROUILLAGE CENTRAGE — couche CSS !important (selecteurs body>nav.X) */
+body>nav.main-menu,body>nav.social-menu,body>header.toolbar{
+ display:flex!important;justify-content:center!important;align-items:center!important;
+ margin:0 auto!important;width:100%!important;float:none!important;flex-wrap:wrap!important;}
+nav.main-menu{background:linear-gradient(90deg,#1a0b2e,#2a0f45);padding:9px 6px;border-bottom:1px solid var(--line)}
+nav.main-menu ul,nav.social-menu ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;
+ justify-content:center;align-items:center;gap:6px;width:100%}
+nav.main-menu li a{display:inline-block;padding:6px 12px;color:var(--fg);text-decoration:none;border-radius:20px;
+ border:1px solid transparent;font-size:.9rem;transition:background .2s,border-color .2s}
+nav.main-menu li a:hover{border-color:var(--rose);background:rgba(255,95,210,.16)}
+nav.main-menu li a.active{background:linear-gradient(90deg,var(--violet),var(--rose));color:#fff}
+nav.social-menu{background:rgba(10,5,20,.55);padding:6px}
+nav.social-menu li a{display:inline-block;padding:5px 12px;color:var(--silver);text-decoration:none;
+ border:1px solid var(--line);border-radius:16px;font-size:.84rem}
+nav.social-menu li a:hover{color:#fff;border-color:var(--blue);background:rgba(42,140,255,.16)}
+header.toolbar{gap:10px;padding:10px;background:rgba(8,4,16,.5);border-bottom:1px solid var(--line)}
+.toolbar .btn{cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--fg);
+ padding:8px 14px;border-radius:10px;font-family:inherit;font-size:.9rem;text-decoration:none;
+ display:inline-flex;align-items:center;gap:6px}
+.toolbar .btn:hover{border-color:var(--rose)}
+.btn-musique{background:linear-gradient(90deg,#9b30ff,#ff5fd2,#2a8cff,#9b30ff);background-size:300% 100%;
+ color:#fff;border:none;font-weight:bold;animation:discoflow 6s linear infinite}
+@keyframes discoflow{0%{background-position:0 0}100%{background-position:300% 0}}
+/* en-tete de page (gradients varies) */
+.page-header{padding:34px 20px;text-align:center;color:#fff;border-radius:0 0 26px 26px;
+ box-shadow:0 6px 24px rgba(0,0,0,.4)}
+body[data-grad="0"] .page-header{background:linear-gradient(135deg,var(--violet),var(--rose),var(--blue))}
+body[data-grad="1"] .page-header{background:linear-gradient(120deg,var(--blue),var(--violet),var(--rose))}
+body[data-grad="2"] .page-header{background:linear-gradient(135deg,var(--silver),var(--violet),var(--blue))}
+body[data-grad="3"] .page-header{background:linear-gradient(90deg,var(--rose),var(--blue),var(--violet))}
+body[data-grad="4"] .page-header{background:conic-gradient(from 210deg,var(--violet),var(--blue),var(--rose),var(--violet))}
+body[data-grad="5"] .page-header{background:linear-gradient(160deg,var(--blue),var(--silver),var(--rose))}
+.page-header h1{margin:0 0 8px;font-size:1.95rem;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.page-header p{margin:6px auto 0;max-width:780px;color:rgba(255,255,255,.94)}
+.disco{font-size:1.8rem;letter-spacing:.3em}
+.breadcrumb{max-width:1320px;margin:0 auto;padding:12px 20px;color:var(--muted);font-size:.85rem}
+.breadcrumb a{text-decoration:none}.breadcrumb a:hover{text-decoration:underline}
+/* formes (clip-path) — utilitaires */
+.clip0{} .clip1{clip-path:circle(50%)}
+.clip2{clip-path:polygon(25% 6%,75% 6%,100% 50%,75% 94%,25% 94%,0 50%)}
+.clip3{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.clip4{clip-path:polygon(15% 0,85% 0,100% 100%,0 100%)}
+.clip5{clip-path:inset(0 round 12px)}
+/* grille tuiles (index/hub) */
+.tile-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;
+ padding:20px;max-width:1320px;margin:0 auto}
+.tile{display:flex;flex-direction:column;text-decoration:none;color:var(--fg);background:var(--panel);
+ border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.tile:hover{transform:translateY(-4px);box-shadow:0 8px 30px rgba(155,48,255,.4)}
+.tile-thumb{aspect-ratio:1;overflow:hidden;background:#0006;display:block}
+.tile-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.tile-label{padding:11px;text-align:center;font-weight:bold}
+.tile-label small{display:block;color:var(--muted);font-weight:normal;font-size:.75rem;margin-top:3px}
+/* grille media (galerie) */
+.media-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;
+ padding:18px;max-width:1400px;margin:0 auto}
+.media{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;
+ overflow:hidden;display:flex;flex-direction:column}
+.media .thumb{aspect-ratio:1;cursor:pointer;overflow:hidden;background:#0008;display:block}
+.media .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.media .thumb:hover img{transform:scale(1.07)}
+.media figcaption{padding:8px;font-size:.78rem;display:flex;flex-direction:column;gap:2px}
+.fname{word-break:break-all;color:var(--fg)} .fsize,.fdim{color:var(--muted);font-size:.72rem}
+.intro{max-width:900px;margin:18px auto;padding:0 20px;color:var(--muted)}
+/* pagination */
+.pager{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:18px}
+.pager a,.pager span{padding:6px 12px;border:1px solid var(--line);border-radius:8px;
+ text-decoration:none;color:var(--fg)}
+.pager .current{background:linear-gradient(90deg,var(--violet),var(--rose));color:#fff;border:none;cursor:default}
+.pager a:hover{border-color:var(--rose)}
+/* lecteur musique */
+.player{max-width:780px;margin:18px auto;padding:18px;background:var(--panel);
+ border:1px solid var(--line);border-radius:14px}
+.player audio{width:100%;margin:10px 0}
+.playlist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.playlist li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;
+ border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.playlist li:hover{border-color:var(--rose);background:rgba(255,95,210,.12)}
+.playlist li.playing{background:linear-gradient(90deg,rgba(155,48,255,.3),rgba(255,95,210,.3));border-color:var(--rose)}
+.playlist .pn{color:var(--muted);font-size:.78rem}
+/* footer */
+.site-footer{text-align:center;padding:26px;color:var(--muted);border-top:1px solid var(--line);
+ margin-top:30px;font-size:.82rem}
+.site-footer a{color:var(--blue)}
+/* lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(5,2,12,.93);display:flex;align-items:center;
+ justify-content:center;z-index:9999;padding:28px}
+.lightbox[hidden]{display:none!important}
+.lb-img{max-width:92vw;max-height:86vh;object-fit:contain;border:2px solid var(--line);
+ border-radius:8px;box-shadow:0 0 40px rgba(155,48,255,.5);background:#000}
+.lb-btn{position:fixed;background:rgba(30,16,52,.85);color:#fff;border:1px solid var(--line);
+ font-size:1.5rem;cursor:pointer;border-radius:50%;width:48px;height:48px;line-height:1}
+.lb-close{top:18px;right:18px}.lb-prev{left:14px;top:calc(50% - 24px)}.lb-next{right:14px;top:calc(50% - 24px)}
+.lb-caption{position:fixed;bottom:14px;left:0;right:0;text-align:center;color:#e7d8ff;
+ font-size:.85rem;padding:0 20px;word-break:break-all}
+/* animations legeres (<=300ms), aucune infinie sauf bouton Musique */
+.fade{animation:fade .3s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none}.btn-musique{animation:none}}
+
+</style>
+<script>
+window.FONTS=[["Special Elite", "'Special Elite',Georgia,serif"], ["Courier", "'Courier New',Courier,monospace"], ["Georgia", "Georgia,serif"], ["Trebuchet", "'Trebuchet MS',Helvetica,sans-serif"], ["Verdana", "Verdana,Geneva,sans-serif"]];
+(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark')t='dark';document.documentElement.setAttribute('data-theme',t);var fi=parseInt(localStorage.getItem('font-idx'),10);if(isNaN(fi)||fi<0||fi>=window.FONTS.length)fi=0;document.documentElement.style.setProperty('--ui-font',window.FONTS[fi][1],'important');}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+</script>
+</head>
+<body data-shape="3" data-grad="3" data-bg="4">
+<nav class="main-menu" style="display:flex;justify-content:center;align-items:center;margin:0 auto;width:100%;float:none;">
+<ul>
+<li><a class="active" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener">Accueil</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener">Menu Rapide</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html" target="_blank" rel="noopener">Aleatoire</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html" target="_blank" rel="noopener">Mes Bannieres</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/La_Musique_Libre/index.html" target="_blank" rel="noopener">Musique Pascal</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html" target="_blank" rel="noopener">Menu Sociaux</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Toiles_De_Pascal/index.html" target="_blank" rel="noopener">Mon Arts</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html" target="_blank" rel="noopener">Video en ligne</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html" target="_blank" rel="noopener">Clips Video</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/De_Folie_De_Pascal/index.html" target="_blank" rel="noopener">Folie De Pascal</a></li>
+<li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/300_illusions_Optiques/index.html" target="_blank" rel="noopener">Illution Optique</a></li>
+</ul>
+</nav>
+<nav class="social-menu" style="display:flex;justify-content:center;align-items:center;margin:0 auto;width:100%;float:none;">
+<ul>
+<li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+<li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+<li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+<li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+<li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+</ul>
+</nav>
+<header class="toolbar" style="display:flex;justify-content:center;align-items:center;margin:0 auto;width:100%;float:none;">
+<button type="button" class="btn btn-musique" data-action="musique" data-musique="../musique/index.html#player">&#9835; Musique</button>
+<button type="button" class="btn" data-action="font"><span class="lbl">Police</span></button>
+<a class="btn" href="../index.html">&#127968; Accueil</a>
+<button type="button" class="btn" data-action="theme"><span class="lbl">Mode clair</span></button>
+</header>
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="../index.html">Accueil</a> &rsaquo; <span>Musique</span></nav>
+<main>
+<header class="page-header fade"><div class="disco">&#9835; &#10070; &#9835;</div><h1>Musique</h1><p>7 pistes libres. Le lecteur s'ouvre dans une fenetre dediee et continue la lecture pendant votre navigation.</p></header><section class="player fade" id="player"><audio id="player-audio" controls preload="none" src="Musique%20%281%29.mp3"></audio><ul class="playlist"><li class="playing" data-action="track" data-idx="0" data-src="Musique%20%281%29.mp3"><span>&#9835; Musique (1)</span><span class="pn">740 Ko</span></li><li data-action="track" data-idx="1" data-src="Musique%20%282%29.mp3"><span>&#9835; Musique (2)</span><span class="pn">8.4 Mo</span></li><li data-action="track" data-idx="2" data-src="Musique%20%283%29.mp3"><span>&#9835; Musique (3)</span><span class="pn">7.7 Mo</span></li><li data-action="track" data-idx="3" data-src="Musique%20%284%29.mp3"><span>&#9835; Musique (4)</span><span class="pn">4.3 Mo</span></li><li data-action="track" data-idx="4" data-src="Musique%20%285%29.mp3"><span>&#9835; Musique (5)</span><span class="pn">10.8 Mo</span></li><li data-action="track" data-idx="5" data-src="Musique%20%286%29.mp3"><span>&#9835; Musique (6)</span><span class="pn">2.2 Mo</span></li><li data-action="track" data-idx="6" data-src="Musique%20%287%29.mp3"><span>&#9835; Musique (7)</span><span class="pn">14.6 Mo</span></li></ul></section>
+</main>
+
+<footer class="site-footer">Site genere hors-ligne &middot; Theme disco &middot; Ressources externes en echec silencieux &middot; <a href="../index.html">Accueil</a></footer>
+<script>
+
+(function(){
+ "use strict";
+ function setStyle(el,styles){if(!el)return;for(var k in styles)el.style.setProperty(k,styles[k],'important');}
+ function center(){
+  var c={display:'flex','justify-content':'center','align-items':'center',margin:'0 auto',width:'100%',float:'none'};
+  setStyle(document.querySelector('body>nav.main-menu'),c);
+  setStyle(document.querySelector('body>nav.social-menu'),c);
+  setStyle(document.querySelector('body>header.toolbar'),c);
+ }
+ var FONTS=window.FONTS||[];
+ function curFont(){try{var v=parseInt(localStorage.getItem('font-idx'),10);return isNaN(v)?0:v;}catch(e){return 0;}}
+ function applyFont(i){
+  if(!FONTS.length)return;
+  i=((i%FONTS.length)+FONTS.length)%FONTS.length;
+  document.documentElement.style.setProperty('--ui-font',FONTS[i][1],'important');
+  try{localStorage.setItem('font-idx',String(i));}catch(e){}
+  var b=document.querySelector('[data-action="font"]');
+  if(b){var l=b.querySelector('.lbl')||b;l.textContent='Police : '+FONTS[i][0];}
+ }
+ function cycleFont(){applyFont(curFont()+1);}
+ function toggleTheme(){
+  var cur=document.documentElement.getAttribute('data-theme')==='light'?'light':'dark';
+  var n=cur==='light'?'dark':'light';
+  document.documentElement.setAttribute('data-theme',n);
+  try{localStorage.setItem('theme',n);}catch(e){}
+  syncTheme();
+ }
+ function syncTheme(){
+  var b=document.querySelector('[data-action="theme"]');if(!b)return;
+  var dark=document.documentElement.getAttribute('data-theme')!=='light';
+  var l=b.querySelector('.lbl')||b;l.textContent=dark?'Mode clair':'Mode sombre';
+ }
+ function openMusique(el){
+  var u=el.getAttribute('data-musique');if(!u)return;
+  try{window.open(u,'lecteurMusique','width=480,height=380,scrollbars=yes,resizable=yes');}catch(e){}
+ }
+ var MEDIA=window.MEDIA||[];var curIdx=-1,lb,lbImg,lbCap;
+ function lbEls(){lb=document.getElementById('lightbox');lbImg=document.getElementById('lb-img');lbCap=document.getElementById('lb-cap');}
+ function openLb(i){
+  lbEls();if(!lb||!MEDIA.length)return;
+  curIdx=((i%MEDIA.length)+MEDIA.length)%MEDIA.length;var m=MEDIA[curIdx];
+  lbImg.setAttribute('src',m.src);lbImg.setAttribute('alt',m.name||'');
+  if(lbCap)lbCap.textContent=(m.name||'')+(m.dim?(' — '+m.dim):'')+(m.size?(' — '+m.size):'');
+  lb.hidden=false;
+ }
+ function closeLb(){lbEls();if(lb){lb.hidden=true;if(lbImg)lbImg.setAttribute('src','');curIdx=-1;}}
+ function navLb(d){if(curIdx<0)return;openLb(curIdx+d);}
+ function playTrack(i){
+  var a=document.getElementById('player-audio');var items=document.querySelectorAll('.playlist li');
+  if(!a||!items.length||i<0||i>=items.length)return;
+  var s=items[i].getAttribute('data-src');if(!s)return;
+  a.setAttribute('src',s);var p=a.play();if(p&&p.catch)p.catch(function(){});
+  for(var j=0;j<items.length;j++)items[j].classList.toggle('playing',j===i);
+  try{localStorage.setItem('last-track',String(i));}catch(e){}
+ }
+ document.addEventListener('click',function(e){
+  var t=e.target;
+  if(t&&t.id==='lightbox'){closeLb();return;}
+  var el=t;
+  while(el&&el!==document){
+   var a=el.getAttribute&&el.getAttribute('data-action');
+   if(a){
+    if(a==='theme'){e.preventDefault();toggleTheme();}
+    else if(a==='font'){e.preventDefault();cycleFont();}
+    else if(a==='musique'){e.preventDefault();openMusique(el);}
+    else if(a==='open'){e.preventDefault();openLb(parseInt(el.getAttribute('data-idx'),10)||0);}
+    else if(a==='lb-close'){e.preventDefault();closeLb();}
+    else if(a==='lb-prev'){e.preventDefault();navLb(-1);}
+    else if(a==='lb-next'){e.preventDefault();navLb(1);}
+    else if(a==='track'){e.preventDefault();playTrack(parseInt(el.getAttribute('data-idx'),10)||0);}
+    return;
+   }
+   el=el.parentNode;
+  }
+ },false);
+ document.addEventListener('keydown',function(e){
+  lbEls();if(!lb||lb.hidden)return;
+  if(e.key==='Escape')closeLb();
+  else if(e.key==='ArrowLeft')navLb(-1);
+  else if(e.key==='ArrowRight')navLb(1);
+ },false);
+ (function(){var a=document.getElementById('player-audio');if(a){a.addEventListener('ended',function(){
+   var pl=document.querySelectorAll('.playlist li.playing');
+   var n=document.querySelectorAll('.playlist li').length;
+   var cur=pl.length?parseInt(pl[0].getAttribute('data-idx'),10):-1;
+   if(n)playTrack((cur+1)%n);
+  });}})();
+ function init(){center();applyFont(curFont());syncTheme();}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+
+</script>
+</body>
+</html>
